@@ -1,0 +1,166 @@
+# Main System:
+
+welcome page lodding app (redirect to login after 10sec)
+
+
+language selection at welcome page 
+then login/register 
+
+- profile: contact OTP verification
+
+
+Notification :
+- email 
+- sms (sms server app)
+
+
+Refresh page in every 5 sec 
+
+before physical service starting make client and maid OTP verfication 
+
+
+
+---------------------------------------------
+# Client:
+- profile Verify (done)
+
+- rating from maid
+- 
+
+
+
+- client home: card (img, name, number , ratings) View all Details then "apply"
+
+
+---------------------------------------------
+# Maid:
+
+- Request Amount : 
+
+# Plans: (Part time/Full time)
+- monthly (15000)
+- per hrs (150)
+- per day (24 hr) (900) 
+
+
+# Services:
+- Cooking (normal/pro)
+- caretaking (also mention small actions)
+- baby setting (also mention small actions)
+- house takecare 
+- Clothing
+- Eldercare 
+
+
+# Maid Complaint
+- maidprofile : reason
+
+
+# Menu Icon at nav bar (burger icon): (done)
+at bottom show the buttons :
+- about us
+- contact us (form : username, message) [show in verification page]
+- terms and conditions
+- Refere to friends
+- logout
+
+
+
+
+
+---------------------------------------------
+# Verification:
+
+Auto Verify Addhar Button at eg:http://127.0.0.1:8000/verifyprofile/2 (done)
+
+- contact us (form : username, message) [show in verification page] (done)
+
+Addhar Card db : add | view | edit   
+
+
+# Screen Views:
+
+login
+Profile
+verification
+payment
+rating
+feedback
+
+search
+Ai (recomemdation)
+
+
+App code 
+
+
+
+
+
+# Payment:
+
+pay with only debit card 
+
+
+
+
+# Hosting Server fixing:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Done:
+- welcome page : seprate logo img and login cards content 
+- mobile app client : profile img upload 
+- menu icon : minimize when click on off focus 
+- incorrect password tost 
+- enter password : view icon (eye)
+- form validation : password , contact 
+- shift little left side the nav bar icon and title 
+- maid - contact : number validation
+- forgot password : client and maid account 
+- register to login maid flow check : csrf token invalid
+- from navbar - remove maid app and client app words 
+- remove the verify profile ligin buton from home (provide seprate link)
+- fix the ref friend link 
+- fix addhar card data 
+
+
+- upload addhar card data  
+- on upload profile image add tost : " upload doc 1st and get your profile verified" 
+- remove the + and - icons from the mobile app (zoom buttons)
+- get user lat log : from GPS
+- aadhar card db view 
+- aadhar card : 
+- remove the lat long from register form 
+- apply form validation to mobile GPS lat long 
+- client side new user register broken
+
+- maid service seprate by ";" not buy ","
+- payment page  
+- client view : click on book maid  
+- allow gps permission to this app : MSG
+- Msg : invalid to this username doest not exist
+- maid view : home page error  
+- Maid : NOtification 
+
+- client to maid : complaints
+- upload aadhar card data mandatoryly
+- search : service 
+
+- add Notification Tags : (unique client , all users)
+
+- Client : AI 
+- location update button on profile
+- Maid : Guide 
+
